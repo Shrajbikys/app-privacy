@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Поддержка приложения Бюджетолог. Покупки, бюджет, iCloud, восстановление данных и Premium. Financial Assistant support, contact and troubleshooting.">
+  <title>Бюджетолог — Поддержка · Financial Assistant — Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fafbf9;
+      --ink: #142a29;
+      --body: #304543;
+      --dim: #516761;
+      --brand: #00665a;
+      --border: #d3ded9;
+      --wash: #e5f3ed;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0e1919;
+        --ink: #f0f8f6;
+        --body: #d1dfdb;
+        --dim: #abc2bd;
+        --brand: #81dfc7;
+        --border: #304744;
+        --wash: #19332f;
+      }
+    }
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--body);
+      font: 1.0625rem/1.62 system-ui, -apple-system, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    main { max-width: 46rem; margin: auto; padding: 0 clamp(1.125rem, 5vw, 2.5rem) 3rem }
+    #en:not(:target), #en:target ~ #ru { display: none }
+    header, .logo, nav { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem }
+    header { padding: 1.35rem 0; justify-content: space-between; border-bottom: 1px solid var(--border) }
+    .logo { font-weight: 720; letter-spacing: -.025em; color: var(--ink); line-height: 1.3 }
+    svg { width: 2rem; height: 2rem; color: var(--brand) }
+    nav { font-size: .9375rem; gap: .125rem }
+    nav > * { padding: .67rem .8rem; line-height: 1.5 }
+    nav span { background: var(--wash); color: var(--brand); font-weight: 650; border-radius: .6rem }
+    a { color: var(--brand); text-underline-offset: .18em; text-decoration-thickness: .075em }
+    a:hover { text-decoration-thickness: .13em }
+    a:focus-visible, summary:focus-visible { outline: .18rem solid currentColor; outline-offset: .15rem }
+    h1, h2 { color: var(--ink); line-height: 1.17; text-wrap: balance }
+    h1 {
+      font-size: clamp(1.35rem, 6.1vw, 2.85rem);
+      margin: clamp(2rem, 6vw, 3.2rem) 0 .85rem;
+      letter-spacing: -.035em;
+    }
+    h2 { font-size: 1.35rem; letter-spacing: -.018em; margin: 2.3rem 0 .85rem }
+    p { margin: .75rem 0 }
+    strong { color: var(--ink); font-weight: 650 }
+    .lead { font-size: 1.125rem; line-height: 1.5; margin: 0 0 1.1rem }
+    .mail {
+      display: inline-flex; gap: .65rem; align-items: center; max-width: 100%;
+      background: var(--brand); color: var(--paper); padding: .8rem 1.15rem; border-radius: .85rem;
+      font-weight: 650; text-decoration: none; line-height: 1.45;
+    }
+    .mail svg { flex: none; width: 1.3rem; height: 1.3rem; color: inherit }
+    .mail:hover { text-decoration: underline }
+    .mail:focus-visible { outline-color: var(--brand) }
+    .guide { margin: 1.35rem 0 2.3rem; font-size: 1rem }
+    .guide p:last-child { padding: .85rem 1rem; background: var(--wash); border-radius: .8rem }
+    details { border-bottom: 1px solid var(--border) }
+    details:first-of-type { border-top: 1px solid var(--border) }
+    summary {
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      font-weight: 620; color: var(--ink); cursor: pointer; list-style: none;
+      padding: 1rem .25rem 1rem 0; line-height: 1.4;
+    }
+    summary::-webkit-details-marker { display: none }
+    summary::after {
+      content: ""; flex: none; width: .56rem; height: .56rem;
+      border-right: .125rem solid var(--brand); border-bottom: .125rem solid var(--brand);
+      transform: translateY(-.1rem) rotate(45deg);
+    }
+    details[open] summary::after { transform: translateY(.15rem) rotate(225deg) }
+    details[open] summary, summary:hover { color: var(--brand) }
+    .answer { padding: 0 0 1.2rem }
+    .answer > :first-child { margin-top: 0 }
+    .answer > :last-child { margin-bottom: 0 }
+    ul { padding-inline-start: 1.3rem }
+    li { margin-block: .45rem }
+    li::marker { color: var(--brand) }
+    footer { margin-top: 1.5rem; font-size: 1rem }
+    footer a { display: inline-block; padding-block: .75rem }
+    @media (forced-colors: active) {
+      .mail { border: 1px solid LinkText }
+      summary::after { border-color: ButtonText }
+    }
+    @media (max-width: 30rem) {
+      header { gap: .5rem; padding: 1rem 0 }
+      body { font-size: 1rem }
+      nav > * { padding-inline: .62rem }
+      h2 { font-size: 1.23rem }
+    }
+    @media print {
+      :root { color-scheme: light; --ink: black; --body: black; --dim: #444; --brand: #034f47; --paper: white; --wash: white }
+      nav, .mail svg { display: none }
+      .mail { background: white; color: black; padding: 0 }
+      details::details-content { content-visibility: visible }
+      main { padding: 0 }
+      body { font-size: 11pt }
+      h1, h2 { break-after: avoid }
+      p { orphans: 3; widows: 3 }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article id="en" lang="en" aria-labelledby="title-en">
+      <header>
+        <div class="logo">
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <path d="M8 9h16M8 16h10M8 23h6m6-2 2 2 4-5" stroke="var(--paper)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Financial Assistant
+        </div>
+        <nav aria-label="Language">
+          <a href="#ru" lang="ru" hreflang="ru">Русский</a>
+          <span aria-current="true">English</span>
+        </nav>
+      </header>
+      <h1 id="title-en">Help and support</h1>
+      <p class="lead">Ask a question about Financial Assistant, report a problem or suggest an improvement.</p>
+      <a class="mail" href="mailto:arealprog@gmail.com?subject=Financial%20Assistant%20support">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/>
+        </svg>
+        <span>arealprog@gmail.com</span>
+      </a>
+      <div class="guide">
+        <p>If something goes wrong, tell us what you did, what you expected and what happened. Include your iPhone or iPad model, system version, app version and app language.</p>
+        <p><strong>Protect your privacy.</strong> Hide names, amounts and account labels in screenshots. Leave out passwords, banking details, receipts and backup files.</p>
+      </div>
+
+      <section>
+        <h2>Getting started and budgeting</h2>
+        <details>
+          <summary>How do I record my first purchase?</summary>
+          <div class="answer">
+            <p>When you first open the app, choose your currency and enter your current balance. Tap Skip if you prefer to do this later.</p>
+            <p>Go to Expenses → Add purchase. Choose a category, enter the amount and check the account and date. Tap the checkmark at the top right to save.</p>
+          </div>
+        </details>
+        <details>
+          <summary>How do I enter or correct my account balance?</summary>
+          <div class="answer">
+            <p>Open Income and tap the card icon at the top. Tap the … menu next to your account and choose Enter current balance. If you have entered a balance before, choose Reconcile balance.</p>
+            <p>Enter the amount in the account now. The app allows for transactions you’ve already recorded when it reconciles the balance. You don’t need to connect your bank.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Why does my remaining budget differ from my balance?</summary>
+          <div class="answer">
+            <p>Your account balance reflects recorded transactions. Your remaining budget is the part of your monthly limit still available to spend. It accounts for this month’s spending and unpaid bills due by the end of the month, including overdue bills.</p>
+            <p>For example, with a $2,000 monthly limit, $800 spent and $600 in rent due, you have $600 left to spend. When you mark the rent as paid, it moves into your expenses and counts only once.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Why am I missing reminders?</summary>
+          <div class="answer">
+            <p>Go to Settings → Reminders and turn reminders on. Check iOS Permission. If notifications are disabled, tap Open and allow notifications in your device settings.</p>
+            <p>Check the notification time and Upcoming Reminders. To hide amounts in notifications, turn off Show Amount.</p>
+          </div>
+        </details>
+      </section>
+
+      <section>
+        <h2>Data and backups</h2>
+        <details>
+          <summary>How do I move my data to another iPhone or iPad?</summary>
+          <div class="answer">
+            <p>Sign in to iCloud with the same Apple Account on both devices. In the app, open Settings → Data and turn on iCloud Sync. Check the status under the switch and wait for your records to appear on the new device.</p>
+            <p>Sync is free. Turning sync off leaves existing copies in place. For a one-time transfer without iCloud, use a ZIP backup.</p>
+          </div>
+        </details>
+        <details>
+          <summary>How do I create or restore a backup?</summary>
+          <div class="answer">
+            <p>Go to Settings → Data → Create Backup. Save the ZIP file somewhere secure. <strong>Financial records and receipt images in the archive have no password protection.</strong></p>
+            <p>To restore, select Restore from backup on the same screen. Select the ZIP, review the record and match counts, choose an import mode and tap Import.</p>
+            <p>The app reads backup formats 8–11. If your backup uses an older format (1–7), keep the original file and contact support. Include the format number and leave out the archive.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Which import mode should I choose?</summary>
+          <div class="answer">
+            <ul><li><strong>Skip conflicts</strong> adds new records and keeps matching records on your device unchanged.</li><li><strong>Merge</strong> updates matching records from the backup and adds new ones.</li><li><strong>Replace data</strong> replaces your current records with the contents of the archive. It deletes records missing from the backup.</li></ul>
+            <p>Save a separate backup of your current data before importing.</p>
+          </div>
+        </details>
+      </section>
+
+      <section>
+        <h2>Premium and subscriptions</h2>
+        <details>
+          <summary>How do I restore Premium?</summary>
+          <div class="answer">
+            <p>Check that the App Store is using the Apple Account you used to buy Premium. In the app, go to Settings → Premium → Restore Purchases.</p>
+            <p>If you still don’t have access, follow <a href="https://support.apple.com/en-us/108096">Apple’s purchase recovery instructions</a>. To restore your financial records, use iCloud or a ZIP backup.</p>
+          </div>
+        </details>
+        <details>
+          <summary>How do I cancel my subscription?</summary>
+          <div class="answer">
+            <p>If your subscription is active, go to Settings → Premium → Manage Subscription in the app. You can also open your device settings, tap your name, select Subscriptions and choose Financial Assistant. Tap Cancel Subscription.</p>
+            <p>Your records remain available when the subscription ends. Lifetime access is a one-time purchase. <a href="https://support.apple.com/en-us/118428">More about canceling a subscription with Apple</a>.</p>
+          </div>
+        </details>
+      </section>
+
+      <footer>
+        <a href="https://shrajbikys.github.io/app-privacy/FinancialAssistant-Privacy.html#en" hreflang="en">Privacy Policy</a>
+      </footer>
+    </article>
+
+    <article id="ru" lang="ru" aria-labelledby="title-ru">
+      <header>
+        <div class="logo">
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <path d="M8 9h16M8 16h10M8 23h6m6-2 2 2 4-5" stroke="var(--paper)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Бюджетолог
+        </div>
+        <nav aria-label="Язык">
+          <span aria-current="true">Русский</span>
+          <a href="#en" lang="en" hreflang="en">English</a>
+        </nav>
+      </header>
+      <h1 id="title-ru">Помощь и поддержка</h1>
+      <p class="lead">Задайте вопрос о «Бюджетологе», сообщите об ошибке или предложите улучшение.</p>
+      <a class="mail" href="mailto:arealprog@gmail.com?subject=%D0%91%D1%8E%D0%B4%D0%B6%D0%B5%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%20%E2%80%94%20%D0%BE%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B2%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D1%83">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/>
+        </svg>
+        <span>arealprog@gmail.com</span>
+      </a>
+      <div class="guide">
+        <p>Если возникла ошибка, расскажите, что вы сделали, чего ожидали и что произошло. Укажите модель устройства, версии системы и приложения, а также язык интерфейса.</p>
+        <p><strong>Защитите свои данные.</strong> Скройте имена, суммы и названия счетов на снимках экрана. Не отправляйте пароли, банковские реквизиты, чеки и резервные копии.</p>
+      </div>
+
+      <section>
+        <h2>Первые шаги и бюджет</h2>
+        <details>
+          <summary>Как записать первую покупку?</summary>
+          <div class="answer">
+            <p>При первом запуске выберите валюту и укажите остаток на счёте. Если хотите сделать это позже, нажмите «Пропустить».</p>
+            <p>Откройте «Расходы» → «Добавить покупку». Выберите категорию, укажите сумму и проверьте счёт и дату. Нажмите галочку вверху справа, чтобы сохранить покупку.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Как указать или уточнить остаток на счёте?</summary>
+          <div class="answer">
+            <p>В разделе «Доходы» нажмите значок карты вверху. Откройте меню «…» рядом с нужным счётом и выберите «Указать текущий остаток». Если вы уже вводили сумму, выберите «Сверить остаток».</p>
+            <p>Введите сумму, которая есть на счёте сейчас. Приложение учтёт уже записанные операции при сверке. Подключать банк не нужно.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Почему остаток на счёте отличается от остатка бюджета?</summary>
+          <div class="answer">
+            <p>Остаток на счёте отражает уже учтённые операции. Остаток бюджета показывает, сколько ещё можно потратить в пределах месячного лимита. Из лимита вычитаются расходы месяца и неоплаченные обязательства до конца месяца, включая просроченные.</p>
+            <p>Например, при лимите 50 000 ₽, расходах 20 000 ₽ и предстоящей аренде 15 000 ₽ доступно ещё 15 000 ₽. Когда вы отметите аренду оплаченной, она перейдёт в расходы и повторно из лимита не вычтется.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Почему не приходят напоминания?</summary>
+          <div class="answer">
+            <p>В приложении откройте «Настройки» → «Напоминания». Убедитесь, что напоминания включены. Проверьте строку «Разрешение iOS». Если уведомления запрещены, нажмите «Открыть» и разрешите их в системных настройках.</p>
+            <p>Проверьте время уведомления и раздел «Ближайшие напоминания». Чтобы скрыть суммы в уведомлениях, выключите «Показывать сумму».</p>
+          </div>
+        </details>
+      </section>
+
+      <section>
+        <h2>Данные и резервные копии</h2>
+        <details>
+          <summary>Как перенести данные на другой iPhone или iPad?</summary>
+          <div class="answer">
+            <p>На обоих устройствах войдите в iCloud с одним Аккаунтом Apple. В приложении откройте «Настройки» → «Данные» и включите параметр «Синхронизация с iCloud». Проверьте статус под переключателем и дождитесь появления записей на новом устройстве.</p>
+            <p>Синхронизация бесплатна. Отключение синхронизации сохраняет существующие копии. Для разового переноса без iCloud используйте резервную копию ZIP.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Как создать и восстановить резервную копию?</summary>
+          <div class="answer">
+            <p>В разделе «Настройки» → «Данные» выберите «Создать резервную копию». Сохраните ZIP в защищённом месте. <strong>Финансовые записи и фотографии чеков в архиве не защищены паролем.</strong></p>
+            <p>Для восстановления выберите «Восстановить из копии» в том же разделе. Укажите ZIP, проверьте количество записей и совпадений, выберите режим и нажмите «Импортировать».</p>
+            <p>Приложение поддерживает форматы резервных копий с 8-го по 11-й. Если версия формата от 1 до 7, сохраните исходный файл и напишите в поддержку. Укажите номер версии, а сам архив оставьте у себя.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Какой режим импорта выбрать?</summary>
+          <div class="answer">
+            <ul><li><strong>Пропустить конфликты.</strong> Приложение добавит только новые записи. Совпадающие записи на устройстве сохранятся без изменений.</li><li><strong>Объединить.</strong> Приложение обновит совпадающие записи из архива и добавит новые.</li><li><strong>Заменить данные.</strong> Содержимое архива полностью заменит текущие данные. Записи, которых в нём нет, будут удалены.</li></ul>
+            <p>Перед импортом сохраните отдельную резервную копию текущих данных.</p>
+          </div>
+        </details>
+      </section>
+
+      <section>
+        <h2>Premium и подписка</h2>
+        <details>
+          <summary>Как восстановить доступ к Premium?</summary>
+          <div class="answer">
+            <p>Убедитесь, что для покупок в App Store используется тот же Аккаунт Apple, с которого вы оплатили Premium. В приложении откройте «Настройки» → Premium → «Восстановить покупки».</p>
+            <p>Если доступ не появился, проверьте покупку по <a href="https://support.apple.com/ru-ru/108096">инструкции Apple</a>. Для восстановления финансовых записей используйте iCloud или ZIP.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Как отменить продление подписки?</summary>
+          <div class="answer">
+            <p>При действующей подписке откройте «Настройки» → Premium → «Управление подпиской». Можно также открыть системные настройки, нажать своё имя, выбрать «Подписки» и найти «Бюджетолог». Затем нажмите «Отменить подписку».</p>
+            <p>После окончания подписки ваши записи сохранятся. Бессрочный доступ оплачивается один раз. <a href="https://support.apple.com/ru-ru/118428">Подробнее об отмене подписки у Apple</a>.</p>
+          </div>
+        </details>
+      </section>
+
+      <footer>
+        <a href="https://shrajbikys.github.io/app-privacy/FinancialAssistant-Privacy.html#ru" hreflang="ru">Политика конфиденциальности</a>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
