@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Как Бюджетолог хранит ваши данные и как ими управлять. How Financial Assistant handles your data and how you can manage it.">
+  <title>Бюджетолог — Политика конфиденциальности · Financial Assistant — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fafbf9;
+      --ink: #142a29;
+      --body: #304543;
+      --dim: #516761;
+      --brand: #00665a;
+      --border: #d3ded9;
+      --wash: #e5f3ed;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0e1919;
+        --ink: #f0f8f6;
+        --body: #d1dfdb;
+        --dim: #abc2bd;
+        --brand: #81dfc7;
+        --border: #304744;
+        --wash: #19332f;
+      }
+    }
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--body);
+      font: 1.0625rem/1.62 system-ui, -apple-system, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    main { max-width: 46rem; margin: auto; padding: 0 clamp(1.125rem, 5vw, 2.5rem) 3rem }
+    #en:not(:target), #en:target ~ #ru { display: none }
+    header, .logo, nav { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem }
+    header { padding: 1.35rem 0; justify-content: space-between; border-bottom: 1px solid var(--border) }
+    .logo { font-weight: 720; letter-spacing: -.025em; color: var(--ink); line-height: 1.3 }
+    svg { width: 2rem; height: 2rem; color: var(--brand) }
+    nav { font-size: .9375rem; gap: .125rem }
+    nav > * { padding: .67rem .8rem; line-height: 1.5 }
+    nav span { background: var(--wash); color: var(--brand); font-weight: 650; border-radius: .6rem }
+    a { color: var(--brand); text-underline-offset: .18em; text-decoration-thickness: .075em }
+    a:hover { text-decoration-thickness: .13em }
+    a:focus-visible { outline: .18rem solid currentColor; outline-offset: .15rem }
+    h1, h2 { color: var(--ink); line-height: 1.17; text-wrap: balance }
+    h1 {
+      font-size: clamp(1.35rem, 6.1vw, 2.85rem);
+      margin: clamp(2rem, 6vw, 3.2rem) 0 .85rem;
+      letter-spacing: -.035em;
+    }
+    h2 { font-size: 1.35rem; letter-spacing: -.018em; margin: 2.3rem 0 .85rem }
+    p { margin: .75rem 0 }
+    strong { color: var(--ink); font-weight: 650 }
+    .date, footer { font-size: .9375rem; color: var(--dim) }
+    .summary { border-left: .25rem solid var(--brand); padding: .9rem 1.15rem; background: var(--wash); margin: 1.7rem 0 }
+    .summary p { margin: 0 }
+    footer { border-top: 1px solid var(--border); margin-top: 2.5rem; padding-top: 1rem }
+    @media (max-width: 30rem) {
+      header { gap: .5rem; padding: 1rem 0 }
+      body { font-size: 1rem }
+      nav > * { padding-inline: .62rem }
+      h2 { font-size: 1.23rem }
+    }
+    @media print {
+      :root { color-scheme: light; --ink: black; --body: black; --dim: #444; --brand: #034f47; --paper: white; --wash: white }
+      nav { display: none }
+      main { padding: 0 }
+      body { font-size: 11pt }
+      h1, h2 { break-after: avoid }
+      p { orphans: 3; widows: 3 }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article id="en" lang="en" aria-labelledby="title-en">
+      <header>
+        <div class="logo">
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <path d="M8 9h16M8 16h10M8 23h6m6-2 2 2 4-5" stroke="var(--paper)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Financial Assistant
+        </div>
+        <nav aria-label="Language">
+          <a href="#ru" lang="ru" hreflang="ru">Русский</a>
+          <span aria-current="true">English</span>
+        </nav>
+      </header>
+      <h1 id="title-en">Privacy Policy</h1>
+      <p class="date">Effective <time datetime="2026-12-22">December 22, 2026</time></p>
+      <div class="summary">
+        <p>The app stores your financial records on your device. You decide whether to turn on iCloud sync. The developer cannot access your database.</p>
+      </div>
+
+      <h2>What the app uses</h2>
+      <p>You enter accounts and balances, income, expenses, transfers, scheduled payments, budget limits and savings goals. Financial Assistant uses amounts, currencies, categories and dates to calculate balances and prepare your calendar, forecasts and reports.</p>
+      <p>Records may include notes, receipt photos, shopping lists, property addresses, rental terms, meter information and reminders. The app also saves preferences such as your language and exchange rate provider.</p>
+      <p>You can use the app without registering or connecting a bank account. The app has no advertising networks or third-party behavioral analytics. The developer does not sell your data or track you for advertising.</p>
+
+      <h2>Storage and sync</h2>
+      <p>By default, the app stores records locally. You can turn on sync under Settings → Data → iCloud Sync. Apple then stores your records and receipt images in the private iCloud database associated with your Apple Account so that your devices can share updates.</p>
+      <p>Turning off sync stops updates and leaves existing copies in iCloud and on your other devices. Depending on your system settings, a device backup may also include app data.</p>
+
+      <h2>Exchange rate requests</h2>
+      <p>For currency conversions, the app may automatically request rates from the <a href="https://www.cbr.ru/currency_base/daily/" hreflang="ru">Bank of Russia</a> or <a href="https://frankfurter.dev/">Frankfurter</a>. The default provider depends on your device region. You can change it under Currency and rates. To refine a previous estimate, the app may contact the provider used for the original calculation.</p>
+      <p>The request includes the date of the rate, which may be the date of a transaction. Frankfurter also receives a fixed set of currency and source codes. The services handling the connection can see your IP address. Requests exclude amounts, balances, account names, notes and receipts. The app caches exchange rates on your device.</p>
+
+      <h2>Photos, reminders and app lock</h2>
+      <p><strong>Receipts.</strong> You choose images through the system photo picker or grant camera access to take a picture. The app attaches a copy to the purchase. Deleting the attachment leaves any original in your photo library intact.</p>
+      <p><strong>Reminders.</strong> Your device schedules reminders locally. Titles, dates and amounts may appear on the Lock Screen. You can hide amounts under Settings → Reminders → Show Amount.</p>
+      <p><strong>App lock.</strong> The system checks your identity using Face ID, Touch ID or your device passcode. The app learns which method is available and whether authentication succeeded. It cannot access your biometric data or passcode.</p>
+      <p>You can change or revoke permissions for the camera, notifications and Face ID in your device settings.</p>
+
+      <h2>Purchases and Apple services</h2>
+      <p>Apple handles payments, subscription renewals and purchase restoration. The app checks Premium access using the product identifier, dates and purchase status from StoreKit. The developer does not receive your payment card details.</p>
+      <p>Depending on device settings, Apple may share usage statistics and crash reports with the developer. If you use <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">TestFlight</a>, the developer may also receive feedback and screenshots you submit. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+
+      <h2>Exports and backups</h2>
+      <p>You choose where to save files and whom to share them with. CSV and PDF reports may include transaction names and amounts. <strong>ZIP backups contain financial records and attached receipt photos without password protection.</strong> Store them securely. When you restore a backup, the app reads the archive you select.</p>
+      <p>Using Copy in the calculator puts the number on the system clipboard. When you send a file or paste a number into another app, that app’s privacy practices apply.</p>
+
+      <h2>Correcting and deleting data</h2>
+      <p>Records remain until you delete them or replace them by restoring a backup. You can edit and delete records in the app. Archiving keeps the record. Deleting a purchase also deletes its attached receipt photos.</p>
+      <p>To remove a record across synced devices, delete it in the app while sync is on and wait for the other devices to update. Deleting the app and its data removes the local copy on that device. Manage and delete iCloud data, system backups and exported files separately where you stored them.</p>
+
+      <h2>Support and privacy requests</h2>
+      <p>For privacy questions, contact the developer of Financial Assistant (Бюджетолог) at <a href="mailto:arealprog@gmail.com">arealprog@gmail.com</a>.</p>
+      <p>When you contact support, the developer uses your email address, message and any attachments you send to investigate your issue and reply. <a href="https://policies.google.com/privacy?hl=en">Gmail</a> processes the email. Leave out passwords, banking details, receipts and database backups. Hide personal information in screenshots.</p>
+      <p>Messages may remain in the support mailbox after a reply, even if you delete the app. Email the address above to request a copy of your message, correct or delete information in it, or withdraw consent to processing. Include the subject and approximate date to help locate your message. The developer cannot change records on your device or in your private iCloud database.</p>
+      <footer>
+        <p>GitHub Pages hosts this page. When you visit, <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> logs your IP address for security. This page uses no analytics or advertising scripts.</p>
+        <p>The current policy and its effective date will remain available at this address.</p>
+      </footer>
+    </article>
+
+    <article id="ru" lang="ru" aria-labelledby="title-ru">
+      <header>
+        <div class="logo">
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <path d="M8 9h16M8 16h10M8 23h6m6-2 2 2 4-5" stroke="var(--paper)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Бюджетолог
+        </div>
+        <nav aria-label="Язык">
+          <span aria-current="true">Русский</span>
+          <a href="#en" lang="en" hreflang="en">English</a>
+        </nav>
+      </header>
+      <h1 id="title-ru">Политика конфиденциальности</h1>
+      <p class="date">Действует с <time datetime="2026-12-22">22 декабря 2026 года</time></p>
+      <div class="summary">
+        <p>Приложение хранит финансовые записи на вашем устройстве. Вы сами решаете, включать ли синхронизацию с iCloud. У разработчика нет доступа к вашей базе.</p>
+      </div>
+
+      <h2>Какие данные использует приложение</h2>
+      <p>Вы вводите сведения о счетах и остатках, доходах, расходах, переводах, плановых платежах, лимитах бюджета и целях накоплений. «Бюджетолог» использует суммы, валюты, категории и даты для расчётов, календаря, прогнозов и отчётов.</p>
+      <p>В записях могут быть комментарии, фотографии чеков, списки покупок, адреса объектов, условия аренды, сведения о счётчиках и напоминания. Приложение также сохраняет ваши настройки, включая язык и выбранный источник курсов.</p>
+      <p>Регистрация в приложении и подключение к банку не требуются. В приложении нет рекламных сетей и сторонних средств аналитики поведения. Разработчик не продаёт ваши данные и не использует их для рекламного отслеживания.</p>
+
+      <h2>Хранение и синхронизация</h2>
+      <p>По умолчанию записи остаются на устройстве. В разделе «Настройки» → «Данные» → «Синхронизация с iCloud» можно включить обмен между устройствами. Тогда Apple хранит записи и фотографии чеков в приватной базе iCloud вашего Аккаунта Apple.</p>
+      <p>Отключение синхронизации останавливает обмен. Копии в iCloud и на других устройствах сохраняются. В зависимости от системных настроек данные приложения могут также входить в резервную копию устройства.</p>
+
+      <h2>Запросы курсов валют</h2>
+      <p>Для пересчёта сумм приложение может автоматически запрашивать курсы у <a href="https://www.cbr.ru/currency_base/daily/">Банка России</a> или <a href="https://frankfurter.dev/">Frankfurter</a>. Источник по умолчанию зависит от региона устройства. Его можно изменить в разделе «Валюта и курсы». Для уточнения ранее рассчитанной суммы приложение может обратиться к прежнему источнику.</p>
+      <p>В запрос входит дата курса, которая может совпадать с датой операции. Frankfurter также получает фиксированный список валют и источников курсов. Поставщик курсов и его сетевые сервисы могут видеть IP-адрес, с которого поступил запрос. Суммы, остатки, названия счетов, комментарии и чеки в запрос не входят. Приложение сохраняет полученные курсы на устройстве.</p>
+
+      <h2>Фотографии, напоминания и блокировка</h2>
+      <p><strong>Чеки.</strong> Вы выбираете фотографии через системное меню или разрешаете доступ к камере, чтобы снять чек. Копия изображения прикрепляется к покупке. Если удалить вложение, исходное фото останется в вашей медиатеке.</p>
+      <p><strong>Напоминания.</strong> Устройство формирует их локально. На экране блокировки могут быть видны названия, даты и суммы. Отображение сумм можно изменить в разделе «Настройки» → «Напоминания» → «Показывать сумму».</p>
+      <p><strong>Блокировка приложения.</strong> Личность проверяет система с помощью Face ID, Touch ID или код-пароля устройства. Приложение узнаёт, какой способ доступен и прошла ли проверка. Биометрические данные и код-пароль остаются недоступны приложению.</p>
+      <p>Изменить или отозвать разрешения на использование камеры, уведомлений и Face ID можно в системных настройках устройства.</p>
+
+      <h2>Покупки и службы Apple</h2>
+      <p>Apple обрабатывает оплату, продление подписок и восстановление покупок. Для проверки доступа к Premium приложение получает через StoreKit идентификатор продукта, даты и статус покупки. Данные банковской карты разработчику не передаются.</p>
+      <p>В зависимости от настроек устройства Apple может предоставлять разработчику статистику использования и отчёты о сбоях. При тестировании через <a href="https://www.apple.com/legal/privacy/data/en/test-flight/" lang="en">TestFlight</a> разработчик также может получить ваши отзывы и присланные снимки экрана. Подробнее в <a href="https://www.apple.com/legal/privacy/">политике конфиденциальности Apple</a>.</p>
+
+      <h2>Экспорт и резервные копии</h2>
+      <p>Вы выбираете, где сохранить файлы и кому их передать. Отчёты CSV и PDF могут содержать суммы и названия операций. <strong>Резервная копия ZIP содержит финансовые записи и прикреплённые фотографии чеков без защиты паролем.</strong> Храните её в защищённом месте. При восстановлении приложение читает выбранный вами архив.</p>
+      <p>Кнопка «Копировать» в калькуляторе помещает число в системный буфер обмена. При передаче файла или вставке числа в другое приложение полученные данные обрабатываются по правилам этого приложения.</p>
+
+      <h2>Как изменить или удалить данные</h2>
+      <p>Записи хранятся, пока вы их не удалите или не замените при восстановлении из копии. Вы можете редактировать и удалять записи в приложении. Архивирование сохраняет запись. Если удалить покупку, приложение удалит и прикреплённые к ней фото.</p>
+      <p>Чтобы удалить запись с синхронизируемых устройств, удалите её в приложении при включённой синхронизации и дождитесь обновления на остальных устройствах. Удаление приложения вместе с данными очищает локальную копию на этом устройстве. Данные в iCloud, системные резервные копии и экспортированные файлы удаляются отдельно там, где они хранятся.</p>
+
+      <h2>Поддержка и запросы о данных</h2>
+      <p>По вопросам обработки данных пишите разработчику приложения «Бюджетолог» (Financial Assistant) на <a href="mailto:arealprog@gmail.com">arealprog@gmail.com</a>.</p>
+      <p>Если вы пишете в поддержку, разработчик получает ваш адрес, текст письма и выбранные вами вложения, чтобы разобраться в проблеме и ответить вам. Письма обрабатывает почтовый сервис <a href="https://policies.google.com/privacy?hl=ru">Gmail</a>. Не отправляйте пароли, банковские реквизиты, чеки или архив базы. Скройте личные сведения на снимках экрана.</p>
+      <p>Письма могут оставаться в почтовом ящике поддержки после ответа, даже если вы удалили приложение. Чтобы получить копию обращения, исправить или удалить сведения в нём либо отозвать согласие на обработку данных, напишите по указанному адресу. Для поиска обращения достаточно указать тему и примерную дату. Разработчик не может изменить записи на вашем устройстве или в вашей базе iCloud.</p>
+      <footer>
+        <p>Эта страница размещена на GitHub Pages. При её открытии <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" hreflang="en">GitHub</a> регистрирует IP-адрес посетителя в целях безопасности. На странице нет счётчиков посещений или рекламных скриптов.</p>
+        <p>Актуальная версия политики и дата её вступления в силу публикуются по этому адресу.</p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
